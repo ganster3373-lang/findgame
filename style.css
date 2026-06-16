@@ -1,0 +1,52 @@
+.sunsistem {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#monitor {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 210px 0 0 400px;
+
+}
+
+#mouse {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 355px 0 0 450px;
+}
+
+#keyboard {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 321px 0 0 705px;
+}
+
+#systemblock {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 167px 0 0 84px;
+}
+
+#headphones {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 92px 0 0 684px;
+}
+
+#message {
+    position: absolute;
+    font-family: "Times New Roman", Times, serif;
+    background-color: black;
+    color: white;
+    font-size: 20pt;	
+    top: 0;
+    left: 0;
+    margin: 100px 0 0 320px;
+}
